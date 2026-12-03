@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: keeper-archive
+Version: 0.1.0
+Summary: Личный архив жизни: документы, медиа, родословная, передача наследия
+Author-email: Alexander Belykh <ab@port338.com>
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
